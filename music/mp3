@@ -1,0 +1,12 @@
+<!-- موسيقى خلفية هادئة -->
+<audio autoplay loop muted id="bg-music">
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_b3b46f38e6.mp3?filename=relaxing-ambient-110267.mp3" type="audio/mpeg">
+    متصفحك لا يدعم تشغيل الصوت.
+</audio>
+
+<script>
+    // عند أي ضغطة على الصفحة، الصوت يشتغل
+    document.body.addEventListener('click', function() {
+        document.getElementById('bg-music').muted = false;
+    });
+</script>

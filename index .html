@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هول إن ون - مستلزمات الجولف الفاخرة</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            --bg: #dbe6ed;
+            --surface: #ffffff;
+            --surface-soft: #f2f8fd;
+            --border: #d4dbe2;
+            --text: #0b1f2c;
+            --muted: #4a6271;
+            --primary: #0f7170;
+            --secondary: #188c84;
+            --accent: #d2232a;
+            --accent-soft: #fde7e7;
+            --shadow: 0 22px 66px rgba(16, 46, 66, 0.12);
+            --radius: 22px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: linear-gradient(180deg, var(--bg) 0%, #f7fbff 100%);
+            color: var(--text);
+            line-height: 1.75;
+            padding-top: 88px;
+        }
+
+        body.dark-mode {
+            background: #071317;
+            color: #e8f6fa;
+        }
+
+        body,
+        button,
+        input,
+        textarea,
+        select {
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 88px;
+            z-index: 1020;
+            padding: 0 1rem;
+            background: rgba(255, 255, 255, 0.92) !important;
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(15, 44, 64, 0.12);
+            transition: background 0.3s ease, box-shadow 0.3s ease, padding 0.3s ease;
+        }
+
+        .navbar.scrolled {
+            background: #ffffff !important;
+            box-shadow: 0 20px 40px rgba(15, 44, 64, 0.12);
+        }
+
+        body.dark-mode .navbar {
+            background: rgba(6, 18, 28, 0.92) !important;
+            border-color: rgba(255, 255, 255, 0.08);
+        }
+
+        .navbar .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+        }
+
+        .logo {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid rgba(15, 113, 112, 0.18);
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.02);
+        }
+
+        .brand-text {
+            font-weight: 800;
+            font-size: 1.1rem;
+            line-height: 1.15;
+            color: var(--text);
+        }
+
+        .brand-text span {
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 500;
+            color: var(--muted);
+        }
+
+        body.dark-mode .brand-text {
+            color: #eef6fa;
+        }
+
+        body.dark-mode .brand-text span {
+            color: #98c5d5;
+        }
+
+        .navbar-nav {
+            gap: 0.35rem;
+            align-items: center;
+        }
+
+        .navbar-nav .nav-link {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--muted) !important;
+            padding: 0.8rem 1rem !important;
+            border-radius: 14px;
+            transition: all 0.25s ease;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: var(--primary) !important;
+            background: rgba(15, 113, 112, 0.1);
+        }
+
+        body.dark-mode .navbar-nav .nav-link {
+            color: #d7eef5 !important;
+        }
+
+        body.dark-mode .navbar-nav .nav-link:hover,
+        body.dark-mode .navbar-nav .nav-link.active {
+            color: #9de8d8 !important;
+            background: rgba(24, 140, 132, 0.16);
+        }
+
+        .nav-btn,
+        .nav-admin-btn {
+            min-width: 46px;
+            min-height: 46px;
+            border-radius: 16px;
+            border: 1px solid rgba(15, 44, 64, 0.16);
+            background: #ffffff;
+            color: var(--muted);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.25s ease;
+        }
+
+        .nav-btn:hover,
+        .nav-admin-btn:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+            background: rgba(15, 113, 112, 0.08);
+        }
+
+        body.dark-mode .nav-btn,
+        body.dark-mode .nav-admin-btn {
+            border-color: rgba(255, 255, 255, 0.16);
+            background: rgba(255, 255, 255, 0.05);
+            color: #cff2f0;
+        }
+
+        .nav-admin-btn.active {
+            border-color: var(--accent);
+            color: var(--accent);
+            background: rgba(210, 35, 42, 0.12);
+        }
+
+        body.dark-mode .nav-admin-btn.active {
+            border-color: #7dddc1;
+            color: #7dddc1;
+            background: rgba(37, 117, 99, 0.18);
+        }
+
+        .navbar-toggler {
+            border: 1px solid rgba(15, 44, 64, 0.16);
+            border-radius: 15px;
+            padding: 0.5rem 0.9rem;
+        }
+
+        body.dark-mode .navbar-toggler {
+            border-color: rgba(255, 255, 255, 0.18);
+        }
+
+        section {
+            margin: 3rem 0;
+            padding: 2.5rem 0;
+            background: var(--surface);
+            border-radius: 28px;
+            border: 1px solid rgba(15, 44, 64, 0.08);
+            box-shadow: var(--shadow);
+        }
+
+        body.dark-mode section {
+            background: rgba(8, 19, 30, 0.92);
+            border-color: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.24);
+        }
+
+        section p,
+        section li,
+        section dd,
+        section dt {
+            color: var(--text);
+        }
+
+        .section-card {
+            background: var(--surface);
+            border-radius: 28px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(15, 44, 64, 0.08);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        body.dark-mode .section-card {
+            background: rgba(8, 19, 30, 0.92);
+            border-color: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.24);
+        }
+
+        .section-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 900;
+            margin-bottom: 0.8rem;
+            color: var(--text);
+        }
+
+        .section-desc {
+            max-width: 720px;
+            color: var(--muted);
+            font-size: 1rem;
+            margin-bottom: 1.8rem;
+        }
+
+        body.dark-mode .section-title {
+            color: #f3fbff;
+        }
+
+        body.dark-mode .section-desc {
+            color: #94c8d7;
+        }
+
+        #hero {
+            background: linear-gradient(180deg, #dbe9f4 0%, #f7fbff 100%);
+            color: #fff;
+            text-align: center;
+            padding: 5rem 1.75rem;
+            border-radius: 30px;
+            margin: 1.5rem 0 0;
+            overflow: hidden;
+            position: relative;
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 28px 90px rgba(15, 44, 64, 0.1);
+        }
+
+        #hero::before {
+            content: '';
+            position: absolute;
+            top: -32%;
+            left: -12%;
+            width: 260px;
+            height: 260px;
+            background: rgba(15, 113, 112, 0.08);
+            border-radius: 50%;
+        }
+
+        #hero::after {
+            content: '';
+            position: absolute;
+            bottom: -40px;
+            right: -30px;
+            width: 180px;
+            height: 180px;
+            background: rgba(24, 140, 132, 0.08);
+            border-radius: 50%;
+        }
+
+        #hero h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            line-height: 1.03;
+            margin-bottom: 1rem;
+            color: #fff;
+        }
+
+        #hero p {
+            font-size: 1.05rem;
+            color: rgba(255, 255, 255, 0.88);
+            max-width: 760px;
+            margin: 0 auto 1.8rem auto;
+        }
+
+        #hero .btn-hero {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            background: #fff;
+            color: var(--primary);
+            padding: 1rem 2.4rem;
+            border-radius: 999px;
+            font-weight: 700;
+            border: 1px solid rgba(18, 109, 121, 0.18);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+        }
+
+        #hero .btn-hero:hover {
+            transform: translateY(-2px);
+            background: #f5fbff;
+            color: var(--primary);
+            box-shadow: 0 22px 55px rgba(15, 44, 64, 0.12);
+        }
+
+        body.dark-mode #hero {
+            background: linear-gradient(135deg, #7a1015 0%, #5a0d10 50%, #004d24 100%);
+            box-shadow: 0 26px 80px rgba(0, 0, 0, 0.28);
+        }
+
+        .section-card h2.section-title {
+            margin-top: 0;
+        }
+
+        #about .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        #about .about-img {
+            width: 100%;
+            border-radius: 24px;
+            object-fit: cover;
+            min-height: 420px;
+            box-shadow: 0 30px 70px rgba(15, 44, 64, 0.08);
+        }
+
+        .dark-mode #about .about-img {
+            box-shadow: 0 28px 58px rgba(0, 0, 0, 0.34);
+        }
+
+        .about-text p {
+            color: var(--muted);
+            margin-bottom: 1.3rem;
+            font-size: 1rem;
+        }
+
+        body.dark-mode .about-text p {
+            color: #a8d7e5;
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .stat-card {
+            background: var(--surface-soft);
+            border-radius: 20px;
+            padding: 1.5rem;
+            border: 1px solid rgba(15, 44, 64, 0.08);
+            transition: transform 0.25s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-2px);
+        }
+
+        body.dark-mode .stat-card {
+            background: rgba(255, 255, 255, 0.04);
+            border-color: rgba(255, 255, 255, 0.08);
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--red);
+            margin-bottom: 0.45rem;
+        }
+
+        body.dark-mode .stat-number {
+            color: var(--green-soft);
+        }
+
+        .stat-label {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        body.dark-mode .stat-label {
+            color: #98c6d8;
+        }
+
+        .activities-tabs {
+            display: flex;
+            gap: 0.9rem;
+            flex-wrap: wrap;
+            margin-bottom: 1.8rem;
+        }
+
+        .activity-tab {
+            padding: 0.95rem 1.4rem;
+            border-radius: 999px;
+            border: 1.5px solid rgba(15, 44, 64, 0.12);
+            background: var(--surface);
+            color: var(--text);
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .activity-tab:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+            background: rgba(15, 113, 112, 0.1);
+        }
+
+        .activity-tab.active {
+            background: var(--red);
+            color: #fff;
+            border-color: var(--red);
+        }
+
+        body.dark-mode .activity-tab {
+            background: rgba(255, 255, 255, 0.04);
+            border-color: rgba(255, 255, 255, 0.1);
+            color: #d8f3f2;
+        }
+
+        body.dark-mode .activity-tab.active {
+            background: var(--green);
+            color: #fff;
+            border-color: var(--green);
+        }
+
+        .activity-panel {
+            display: none;
+            animation: fadeIn 0.35s ease both;
+        }
+
+        .activity-panel.active {
+            display: block;
+        }
+
+        .activity-card {
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+            background: var(--surface);
+            border: 1px solid rgba(15, 44, 64, 0.12);
+            border-radius: 20px;
+            padding: 1.6rem;
+            margin-bottom: 1rem;
+            transition: all 0.25s ease;
+        }
+
+        body.dark-mode .activity-card {
+            background: rgba(255, 255, 255, 0.04);
+            border-color: rgba(255, 255, 255, 0.08);
+        }
+
+        .activity-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 22px 50px rgba(15, 44, 64, 0.1);
+        }
+
+        .activity-card-icon {
+            width: 52px;
+            min-width: 52px;
+            height: 52px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+        }
+
+        .icon-red {
+            background: rgba(217, 35, 35, 0.12);
+            color: var(--accent);
+        }
+
+        .icon-green {
+            background: rgba(20, 106, 106, 0.16);
+            color: var(--secondary);
+        }
+
+        .activity-card h5 {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 0.35rem;
+            color: var(--text);
+        }
+
+        body.dark-mode .activity-card h5 {
+            color: #f5fbff;
+        }
+
+        .activity-card p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+
+        body.dark-mode .activity-card p {
+            color: #aacdd9;
+        }
+
+        .activity-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.35rem 0.9rem;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 700;
+        }
+
+        .badge-open {
+            background: rgba(20, 106, 106, 0.14);
+            color: var(--secondary);
+        }
+
+        .badge-closed {
+            background: rgba(217, 35, 35, 0.14);
+            color: var(--accent);
+        }
+
+        .badge-soon {
+            background: rgba(255, 248, 225, 1);
+            color: #d87d31;
+        }
+
+        body.dark-mode .badge-open {
+            background: rgba(125, 221, 193, 0.2);
+            color: #7dddc1;
+        }
+
+        body.dark-mode .badge-closed {
+            background: rgba(217, 35, 35, 0.2);
+            color: #ffb4b4;
+        }
+
+        body.dark-mode .badge-soon {
+            background: rgba(255, 255, 255, 0.1);
+            color: #ffdeb1;
+        }
+
+        .admin-bar {
+            display: none;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.85rem;
+            padding: 1rem 1.2rem;
+            background: rgba(163, 223, 231, 0.22);
+            border-radius: 18px;
+            color: #145557;
+            margin-bottom: 1.5rem;
+        }
+
+        .admin-bar.show {
+            display: flex;
+        }
+
+        body.dark-mode .admin-bar {
+            background: rgba(10, 40, 53, 0.62);
+            color: #c8eff8;
+        }
+
+        .admin-bar button {
+            border: none;
+            border-radius: 16px;
+            background: var(--primary);
+            color: #fff;
+            padding: 0.85rem 1.15rem;
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        .admin-bar button:hover {
+            background: #0d5d5b;
+        }
+
+        .participants-table-wrap {
+            overflow-x: auto;
+            border-radius: 18px;
+            border: 1px solid rgba(15, 44, 64, 0.12);
+        }
+
+        .dark-mode .participants-table-wrap {
+            border-color: rgba(255, 255, 255, 0.08);
+        }
+
+        .participants-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 560px;
+        }
+
+        .participants-table th,
+        .participants-table td {
+            padding: 1rem 1rem;
+            text-align: right;
+            border-bottom: 1px solid rgba(15, 44, 64, 0.1);
+            font-size: 0.92rem;
+        }
+
+        .dark-mode .participants-table th,
+        .dark-mode .participants-table td {
+            border-color: rgba(255, 255, 255, 0.08);
+        }
+
+        .participants-table th {
+            background: rgba(15, 44, 64, 0.05);
+            color: #3e586d;
+            font-weight: 700;
+        }
+
+        body.dark-mode .participants-table th {
+            background: rgba(255, 255, 255, 0.06);
+            color: #d5edf6;
+        }
+
+        .participants-table tr:hover td {
+            background: rgba(15, 44, 64, 0.03);
+        }
+
+        body.dark-mode .participants-table tr:hover td {
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .btn-sm-action {
+            padding: 0.5rem 1rem;
+            border-radius: 12px;
+            font-size: 0.82rem;
+            border: none;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .btn-sm-action:hover {
+            transform: translateY(-1px);
+        }
+
+        .btn-edit {
+            background: rgba(20, 106, 106, 0.16);
+            color: var(--secondary);
+        }
+
+        .btn-delete {
+            background: rgba(217, 35, 35, 0.14);
+            color: var(--accent);
+        }
+
+        body.dark-mode .btn-edit {
+            background: rgba(125, 221, 193, 0.2);
+            color: #7dddc1;
+        }
+
+        body.dark-mode .btn-delete {
+            background: rgba(217, 35, 35, 0.2);
+            color: #ffb4b4;
+        }
+
+        .admin-add-btn {
+            background: var(--accent);
+            color: #fff;
+            border: none;
+            padding: 0.95rem 1.65rem;
+            border-radius: 999px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.25s ease;
+            margin-bottom: 1rem;
+        }
+
+        .admin-add-btn:hover {
+            transform: translateY(-2px);
+            background: #b71f24;
+        }
+
+        body.dark-mode .admin-add-btn {
+            background: var(--secondary);
+        }
+
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.56);
+            z-index: 9999;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .modal-overlay.show {
+            display: flex;
+        }
+
+        .modal-box {
+            width: 100%;
+            max-width: 520px;
+            background: var(--surface);
+            border-radius: 26px;
+            padding: 2rem;
+            box-shadow: 0 35px 90px rgba(15, 44, 64, 0.18);
+        }
+
+        body.dark-mode .modal-box {
+            background: rgba(7, 19, 31, 0.96);
+        }
+
+        .modal-box h5 {
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+            color: var(--text);
+        }
+
+        body.dark-mode .modal-box h5 {
+            color: #eaf8ff;
+        }
+
+        .modal-box .form-control {
+            margin-bottom: 1rem;
+            border-radius: 16px;
+            padding: 1rem 1.1rem;
+            border: 1px solid rgba(15, 44, 64, 0.12);
+            background: var(--surface-soft);
+            color: var(--text);
+        }
+
+        .modal-box .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(15, 113, 112, 0.14);
+        }
+
+        body.dark-mode .modal-box .form-control {
+            background: rgba(255, 255, 255, 0.03);
+            border-color: rgba(255, 255, 255, 0.12);
+            color: #e8f6fa;
+        }
+
+        .modal-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1.2rem;
+        }
+
+        .modal-actions button {
+            border: none;
+            border-radius: 16px;
+            padding: 0.95rem 1.4rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .modal-cancel {
+            background: rgba(15, 44, 64, 0.08);
+            color: var(--text);
+        }
+
+        .modal-save {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        .modal-save:hover {
+            background: #0e6666;
+        }
+
+        body.dark-mode .modal-cancel {
+            background: rgba(255, 255, 255, 0.08);
+            color: #d2eef7;
+        }
+
+        body.dark-mode .modal-save:hover {
+            background: #18a892;
+        }
+
+        #contact .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 2rem;
+        }
+
+        .contact-info-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1.4rem 1.2rem;
+            border-radius: 22px;
+            border-bottom: 1px solid rgba(226, 233, 239, 0.9);
+            background: var(--surface-soft);
+        }
+
+        body.dark-mode .contact-info-card {
+            border-color: rgba(255, 255, 255, 0.08);
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .contact-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            background: rgba(15, 113, 112, 0.14);
+            color: var(--primary);
+            flex-shrink: 0;
+        }
+
+        .contact-info-card h6 {
+            margin-bottom: 0.35rem;
+            color: var(--text);
+            font-size: 1rem;
+            font-weight: 700;
+        }
+
+        .contact-info-card p {
+            margin: 0;
+            color: var(--muted);
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+
+        body.dark-mode .contact-info-card h6 {
+            color: #ecf9ff;
+        }
+
+        body.dark-mode .contact-info-card p {
+            color: #b9dce6;
+        }
+
+        .contact-info-card a {
+            color: var(--primary);
+            word-break: break-word;
+        }
+
+        .contact-info-card a:hover {
+            color: var(--secondary);
+        }
+
+        .form-control,
+        .form-select {
+            width: 100%;
+            border-radius: 16px;
+            border: 1px solid rgba(15, 44, 64, 0.12);
+            padding: 1rem 1rem;
+            background: var(--surface);
+            color: var(--text);
+            transition: all 0.25s ease;
+        }
+
+        .form-control:focus,
+        .form-select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(15, 113, 112, 0.14);
+        }
+
+        body.dark-mode .form-control,
+        body.dark-mode .form-select {
+            background: rgba(255, 255, 255, 0.04);
+            border-color: rgba(255, 255, 255, 0.12);
+            color: #e8f5fb;
+        }
+
+        .form-label {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--text);
+            margin-bottom: 0.55rem;
+            display: block;
+        }
+
+        body.dark-mode .form-label {
+            color: #e9f9ff;
+        }
+
+        .btn-primary {
+            border: none;
+            border-radius: 999px;
+            padding: 1rem 1.6rem;
+            background: var(--accent);
+            color: #fff;
+            font-weight: 700;
+            transition: all 0.25s ease;
+        }
+
+        .btn-primary:hover {
+            background: #b02126;
+            transform: translateY(-1px);
+            box-shadow: 0 18px 42px rgba(217, 35, 35, 0.18);
+        }
+
+        body.dark-mode .btn-primary {
+            background: var(--secondary);
+            color: #fff;
+        }
+
+        body.dark-mode .btn-primary:hover {
+            background: #12a38f;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 1rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 22px;
+            min-height: 240px;
+            box-shadow: 0 20px 50px rgba(15, 44, 64, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            background: linear-gradient(135deg, #0f2a45 0%, #3ea6ff 100%);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+
+        .gallery-item::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.06) 40%, rgba(255, 255, 255, 0) 100%);
+            mix-blend-mode: screen;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .gallery-item::after {
+            content: '';
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.15);
+            top: -60px;
+            left: -50px;
+            filter: blur(12px);
+            z-index: 2;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 26px 62px rgba(15, 44, 64, 0.16);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease, opacity 0.3s ease;
+            position: relative;
+            z-index: 1;
+            opacity: 0.96;
+            filter: contrast(1.05) saturate(1.05);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .gallery-item-overlay {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            padding: 1.2rem 1rem 1rem;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.72) 100%);
+            color: #fff;
+            font-weight: 700;
+            opacity: 0;
+            transform: translateY(12px);
+            transition: all 0.35s ease;
+            z-index: 3;
+        }
+
+        .gallery-item:hover .gallery-item-overlay {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 10000;
+            align-items: center;
+            justify-content: center;
+            padding: 1.25rem;
+        }
+
+        .lightbox.show {
+            display: flex;
+        }
+
+        .lightbox img {
+            max-width: 92%;
+            max-height: 86vh;
+            border-radius: 22px;
+            box-shadow: 0 28px 80px rgba(0, 0, 0, 0.35);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 18px;
+            left: 18px;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.14);
+            color: #fff;
+            border: none;
+            font-size: 1.1rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.2s ease;
+        }
+
+        .lightbox-close:hover {
+            background: rgba(255, 255, 255, 0.22);
+        }
+
+        footer {
+            background: #102a42;
+            color: #9db7c7;
+            padding: 3rem 0 1.5rem;
+            border-radius: 30px 30px 0 0;
+            position: relative;
+        }
+
+        .dark-mode footer {
+            background: #08141d;
+            color: #a3c7d8;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #000 0%, var(--accent) 25%, #fff 50%, var(--green) 75%, #000 100%);
+        }
+
+        footer h5 {
+            color: #fff;
+            font-weight: 800;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a {
+            color: #b3c3d2;
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: #fff;
+        }
+
+        .social-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.08);
+            color: #d8eaf3;
+            transition: all 0.25s ease;
+            font-size: 0.95rem;
+        }
+
+        .social-links a:hover {
+            background: var(--accent);
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        body.dark-mode .social-links a:hover {
+            background: var(--secondary);
+        }
+
+        footer hr {
+            border-color: rgba(255, 255, 255, 0.08);
+            margin: 2rem 0 1rem;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            font-size: 0.82rem;
+            color: #8aa2b3;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 22px;
+            left: 22px;
+            z-index: 1050;
+        }
+
+        .whatsapp-float img {
+            width: 52px;
+            transition: transform 0.3s ease;
+            filter: drop-shadow(0 4px 18px rgba(0, 0, 0, 0.18));
+        }
+
+        .whatsapp-float img:hover {
+            transform: scale(1.08);
+        }
+
+        .custom-toast {
+            position: fixed;
+            top: 94px;
+            left: 50%;
+            transform: translateX(-50%) translateY(-10px);
+            background: rgba(16, 35, 50, 0.95);
+            color: #fff;
+            padding: 12px 20px;
+            border-radius: 999px;
+            box-shadow: 0 18px 45px rgba(15, 44, 64, 0.22);
+            z-index: 10100;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.35s ease;
+            font-size: 0.9rem;
+        }
+
+        .custom-toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        .form-label strong {
+            color: var(--text);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 992px) {
+            .navbar { height: auto; padding: 0.75rem 1rem; }
+            .navbar-collapse { margin-top: 0.75rem; }
+            .navbar-nav { gap: 0.4rem; }
+            .navbar-nav .nav-link { padding: 0.9rem 1rem !important; }
+            .nav-btn,
+            .nav-admin-btn { width: auto; padding: 0.8rem 1rem; }
+            #about .about-grid { grid-template-columns: 1fr; }
+            #contact .contact-grid { grid-template-columns: 1fr; }
+            .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .about-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+
+        @media (max-width: 768px) {
+            body { padding-top: 100px; }
+            #hero { padding: 4rem 1.5rem; }
+            #hero h1 { font-size: 2.2rem; }
+            .section-card { padding: 1.8rem; }
+            .activities-tabs { justify-content: center; }
+            .activity-card { flex-direction: column; align-items: stretch; }
+            .contact-info-card { flex-direction: column; }
+            .gallery-item { min-height: 200px; }
+        }
+
+        @media (max-width: 576px) {
+            .logo { width: 46px; height: 46px; }
+            .brand-text { font-size: 1rem; }
+            .brand-text span { font-size: 0.72rem; }
+            #hero h1 { font-size: 1.75rem; }
+            #hero p { font-size: 1rem; }
+            #hero .btn-hero { width: 100%; }
+            .gallery-grid { grid-template-columns: 1fr; }
+            .about-stats { grid-template-columns: 1fr; }
+            .modal-box { padding: 1.4rem; }
+            .contact-info-card { padding: 1rem; }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="custom-toast" id="customToast"></div>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose"><i class="bi bi-x-lg"></i></button>
+        <img src="" alt="" id="lightboxImg">
+    </div>
+
+    <div class="modal-overlay" id="participantModal">
+        <div class="modal-box">
+            <h5 id="modalTitle">إضافة مشارك</h5>
+            <input type="hidden" id="editId">
+            <input type="text" class="form-control" id="pName" placeholder="الاسم الكامل">
+            <input type="tel" class="form-control" id="pPhone" placeholder="رقم الهاتف">
+            <input type="text" class="form-control" id="pEvent" placeholder="اسم الفعالية">
+            <div class="modal-actions">
+                <button class="modal-save" id="modalSave">حفظ</button>
+                <button class="modal-cancel" id="modalCancel">إلغاء</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== الشريط ===== -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#hero">
+                <img src="images/logo.jpg" alt="شعار" class="logo">
+                <div class="brand-text">مسار التميز التقني<span>بلدية الرصيفة</span></div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#about">من نحن</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#activities">الدورات والبرامج التدريبية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">ألبوم الصور</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">التواصل</a></li>
+                    <li class="nav-item">
+                        <!-- ★ زر الأدمن في الشريط -->
+                        <button class="nav-admin-btn" id="adminBtn" title="الأدمن" aria-label="تسجيل الدخول كأدمن">
+                            <i class="bi bi-person-lock"></i>
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-btn" id="navDarkModeToggle" aria-label="تبديل الوضع">
+                            <i class="bi bi-moon-fill"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="whatsapp-float">
+        <a href="https://wa.me/962781452714" target="_blank" rel="noopener noreferrer" aria-label="واتساب">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="واتساب">
+        </a>
+    </div>
+
+    <section id="hero" style="margin-top:1.5rem;">
+        <div class="container" style="position:relative;z-index:1;">
+            <h1>مرحبًا بك في مسار التميز التقني</h1>
+            <p class="mb-3">حاضنة الإبداع والتميز التقني في الرصيفة، حيث نصنع مهارات المستقبل.</p>
+            <a href="#contact" class="btn-hero">تواصل معنا</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2 class="section-title">من نحن</h2>
+        <p class="section-desc">تعرّف على قصتنا ورسالتنا في العالم الحديث </p>
+        <div class="about-grid">
+            <div><img src="images/we.jpg" alt="عن هول إن ون" class="about-img"></div>
+            <div class="about-text">
+                <p><strong>مسار التميز التقني</strong> تعتبر قاعة مسار التميز التقني الذراع التدريبي الرائد في مدينة الرصيفة، وهي مجهزة بأحدث التقنيات لتقديم برامج تدريبية متخصصة في المجالات التقنية والمهنية. نهدف إلى تمكين الشباب والباحثين عن المعرفة من امتلاك الأدوات اللازمة لمواكبة سوق العمل المتطور، من خلال بيئة تعليمية محفزة ومدربين ذوي كفاءة عالية.</p>
+                <p>نؤمن بأن التدريب التقني ليس مجرد دورات، بل هو استثمار حقيقي في بناء القدرات وفتح آفاق جديدة للابتكار.</p>
+                <p>هدفنا هو جسر الفجوة بين التعليم الأكاديمي ومتطلبات سوق العمل التقني من خلال بيئة تدريبية تفاعلية.</p>
+                <div class="about-stats">
+                    <div class="stat-card"><div class="stat-number">+500</div><div class="stat-label">خريج متميز </div></div>
+                    <div class="stat-card"><div class="stat-number">+30</div><div class="stat-label"> دورة تدريبية</div></div>
+                    <div class="stat-card"><div class="stat-number">+10</div><div class="stat-label">مدرب متخصص</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="activities">
+        <h2 class="section-title">الدورات والبرامج التدريبية</h2>
+        <p class="section-desc">نقدم مجموعة متكاملة من الدورات التقنية والمهنية المصممة لتطوير مهاراتك.</p>
+
+        <div class="admin-bar" id="adminBar">
+            <i class="bi bi-shield-check"></i>
+            <span>وضع الأدمن مفعّل</span>
+            <button id="adminLogoutBtn">خروج</button>
+        </div>
+
+        <div class="activities-tabs">
+            <button class="activity-tab active" data-panel="courses"><i class="bi bi-mortarboard-fill"></i> دورات البرمجة والذكاء الاصطناعي</button>
+            <button class="activity-tab" data-panel="competitions"><i class="bi bi-trophy-fill"></i> الصيانة والمهارات الفنية</button>
+            <button class="activity-tab" data-panel="participants" id="participantsTab" style="display:none;"><i class="bi bi-people-fill"></i> سجل المتدربين</button>
+        </div>
+        <div class="activity-panel active" id="panel-courses">
+            <div class="activity-card"><div class="activity-card-icon icon-red"><i class="bi bi-laptop"></i></div><div><h5>دورة أساسيات الحاسوب (ICDL) <span class="activity-badge badge-open">مفتوحة</span></h5><p>إتقان مهارات نظام التشغيل، برامج الأوفيس، وأساسيات الإنترنت.</p></div></div>
+            <div class="activity-card"><div class="activity-card-icon icon-green"><i class="bi bi-code-slash"></i></div><div><h5>البرمجة بلغة بايثون (Python) <span class="activity-badge badge-soon">قريبًا</span></h5><p>تعلم منطق البرمجة وبناء التطبيقات الذكية من الصفر.</p></div></div>
+            <div class="activity-card"><div class="activity-card-icon icon-red"><i class="bi bi-robot"></i></div><div><h5>المبرمج الصغير (Scratch) <span class="activity-badge badge-open">مفتوحة</span></h5><p>برنامج مخصص للأطفال لتعلم التفكير المنطقي عبر الألعاب.</p></div></div>
+            <div class="activity-card"><div class="activity-card-icon icon-green"><i class="bi bi-pc-display"></i></div><div><h5>صيانة البرمجيات والويندوز <span class="activity-badge badge-closed">مغلقة</span></h5><p>حل مشاكل النظام، تنصيب التعريفات، وحماية الأجهزة من الفيروسات.</p></div></div>
+        </div>
+
+        <div class="activity-panel" id="panel-participants">
+            <button class="admin-add-btn" id="addParticipantBtn"><i class="bi bi-plus-lg"></i> إضافة متدرب جديد</button>
+    
+    <div class="participants-table-wrap">
+        <table class="participants-table">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>اسم المتدرب</th> <th>رقم الهاتف</th>
+                    <th>الدورة المسجل بها</th> <th>الإجراءات</th>
+                </tr>
+            </thead>
+            <tbody id="participantsBody"></tbody>
+        </table>
+    </div>
+    
+    <p id="noParticipants" style="text-align:center;color:var(--text);padding:2rem;display:none;">لا يوجد متدربون مسجلون حالياً</p>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2 class="section-title">ألبوم الصور</h2>
+        <p class="section-desc">لقطات من فعالياتنا ولحظات مميزة</p>
+        <div class="gallery-grid">
+            <div class="gallery-item" data-img="images/imgs1.jpg" data-caption="فعالية جولف مميزة">
+                <img src="images/imgs1.jpg" alt="فعالية جولف مميزة" loading="lazy">
+                <div class="gallery-item-overlay">فعالية جولف مميزة</div>
+            </div>
+            <div class="gallery-item" data-img="images/imgs2.jpg" data-caption="لحظات من التدريب">
+                <img src="images/imgs2.jpg" alt="لحظات من التدريب" loading="lazy">
+                <div class="gallery-item-overlay">لحظات من التدريب</div>
+            </div>
+            <div class="gallery-item" data-img="images/imgs3.jpg" data-caption="تجمع اللاعبين">
+                <img src="images/imgs3.jpg" alt="تجمع اللاعبين" loading="lazy">
+                <div class="gallery-item-overlay">تجمع اللاعبين</div>
+            </div>
+            <div class="gallery-item" data-img="images/imgs4.jpg" data-caption="جوائز البطولة">
+                <img src="images/imgs4.jpg" alt="جوائز البطولة" loading="lazy">
+                <div class="gallery-item-overlay">جوائز البطولة</div>
+            </div>
+            <div class="gallery-item" data-img="images/imgs5.jpg" data-caption="ملعب الجولف">
+                <img src="images/imgs5.jpg" alt="ملعب الجولف" loading="lazy">
+                <div class="gallery-item-overlay">ملعب الجولف</div>
+            </div>
+            <div class="gallery-item" data-img="images/imgs6.jpg" data-caption="حفل الافتتاح">
+                <img src="images/imgs6.jpg" alt="حفل الافتتاح" loading="lazy">
+                <div class="gallery-item-overlay">حفل الافتتاح</div>
+            </div>
+            <div class="gallery-item" data-img="images/imgs7.jpg" data-caption="ورشة العمل">
+                <img src="images/imgs7.jpg" alt="ورشة العمل" loading="lazy">
+                <div class="gallery-item-overlay">ورشة العمل</div>
+            </div>
+            <div class="gallery-item" data-img="images/imgs8.jpg" data-caption="ذكريات مميزة">
+                <img src="images/imgs8.jpg" alt="ذكريات مميزة" loading="lazy">
+                <div class="gallery-item-overlay">ذكريات مميزة</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">التواصل</h2>
+        <p class="section-desc">نسعد بتواصلك معنا في أي وقت</p>
+        <div class="contact-grid">
+            <div>
+                <div class="contact-info-card"><div class="contact-icon icon-red"><i class="bi bi-telephone-fill"></i></div><div><h6>الهاتف</h6><p><a href="tel:+962781452714">0781452714</a></p></div></div>
+                <div class="contact-info-card"><div class="contact-icon icon-green"><i class="bi bi-envelope-fill"></i></div><div><h6>البريد الإلكتروني</h6><p><a href="mailto:technicalexcellencetrackjo@gmail.com">technicalexcellencetrackjo@gmail.com</a></p></div></div>
+                <div class="contact-info-card"><div class="contact-icon icon-red"><i class="bi bi-geo-alt-fill"></i></div><div><h6>العنوان</h6><p><a href="https://maps.app.goo.gl/Db8Bjkw3sY8RKM2p9" target="_blank" rel="noopener noreferrer">الرصيفة، الأردن</a></p></div></div>
+                <div class="contact-info-card"><div class="contact-icon icon-green"><i class="bi bi-clock-fill"></i></div><div><h6>ساعات العمل</h6><p>الأحد - الخميس: 8 صباحًا - 2 مساءً</p></div></div>
+                <div style="margin-top:1.5rem;">
+                    <div class="social-links">
+                        <a href="https://web.facebook.com/profile.php?id=61589262214083" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/technicalexcellencetrackjo/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/Msar_Altmyz_jo" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://wa.me/962781452714" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <form id="contactForm">
+                    <div class="row g-3">
+                        <div class="col-md-6"><label class="form-label">الاسم الكامل</label><input type="text" class="form-control" id="cName" required></div>
+                        <div class="col-md-6"><label class="form-label">رقم الهاتف</label><input type="tel" class="form-control" id="cPhone" required></div>
+                        <div class="col-12"><label class="form-label">البريد الإلكتروني</label><input type="email" class="form-control" id="cEmail" required></div>
+                        <div class="col-12"><label class="form-label">الموضوع</label><input type="text" class="form-control" id="cSubject" required></div>
+                        <div class="col-12"><label class="form-label">الرسالة</label><textarea class="form-control" id="cMessage" rows="5" required></textarea></div>
+                        <div class="col-12"><button type="submit" class="btn btn-primary"><i class="bi bi-send-fill"></i> إرسال الرسالة</button></div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <div style="display:flex;align-items:center;gap:10px;margin-bottom:1rem;">
+                        <img src="images/logo.jpg" alt="شعار" class="logo" style="width:40px;height:40px;">
+                        <div><div style="color:#fff;font-weight:700;font-size:0.95rem;">مسار التميز التقني</div><div style="color:#c3d2df;font-size:0.7rem;">بلدية الرصيفة</div></div>
+                    </div>
+                    <p style="font-size:0.82rem;color:#c3d2df;line-height:1.8;">بوابتكم لتمكين الشباب وتطوير المهارات التقنية والمهنية في مدينة الرصيفة.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>روابط سريعة</h5>
+                    <ul class="footer-links">
+                        <li><a href="#hero">الرئيسية</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#activities">الدورات والبرامج التدريبية</a></li>
+                        <li><a href="#gallery">ألبوم الصور</a></li>
+                        <li><a href="#contact">التواصل</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>تواصل معنا</h5>
+                    <ul class="footer-links">
+                        <li><a href="tel:+962781452714"><i class="bi bi-telephone"></i> 0781452714</a></li>
+                        <li><a href="mailto:technicalexcellencetrackjo@gmail.com"><i class="bi bi-envelope"></i> technicalexcellencetrackjo@gmail.com</a></li>
+                    </ul>
+                    <div class="social-links" style="margin-top:1rem;">
+                        <a href="https://web.facebook.com/profile.php?id=61589262214083" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/technicalexcellencetrackjo/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/Msar_Altmyz_jo" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="footer-bottom">جميع الحقوق محفوظة © 2026   مسار التميز التقني</div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function showToast(msg) {
+            const t = document.getElementById('customToast');
+            t.textContent = msg; t.classList.add('show');
+            setTimeout(() => t.classList.remove('show'), 2500);
+        }
+
+        // === الوضع الليلي ===
+        document.addEventListener('DOMContentLoaded', function() {
+            const btn = document.getElementById('navDarkModeToggle');
+            const icon = btn.querySelector('i');
+            const body = document.body;
+            if (localStorage.getItem('theme') === 'dark') applyDark(true);
+            btn.addEventListener('click', () => applyDark(body.classList.toggle('dark-mode')));
+            function applyDark(isDark) {
+                body.classList.toggle('dark-mode', isDark);
+                icon.className = isDark ? 'bi bi-sun-fill' : 'bi bi-moon-fill';
+                localStorage.setItem('theme', isDark ? 'dark' : 'light');
+            }
+            window.addEventListener('scroll', () => {
+                document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 30);
+            });
+        });
+
+        // === تبويبات الدورات والبرامج التدريبية ===
+        document.querySelectorAll('.activity-tab').forEach(tab => {
+            tab.addEventListener('click', function() {
+                document.querySelectorAll('.activity-tab').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.activity-panel').forEach(p => p.classList.remove('active'));
+                this.classList.add('active');
+                document.getElementById('panel-' + this.dataset.panel).classList.add('active');
+            });
+        });
+
+        // ============================================
+        // ★ نظام الأدمن — زر في الشريط
+        // ============================================
+
+        // ★★★ غيّر كلمة السر هذي ★★★
+        const ADMIN_PASSWORD = 'admin123';
+
+        let isAdmin = localStorage.getItem('isAdmin') === 'true';
+        const adminBtn = document.getElementById('adminBtn');
+
+        // استعادة الجلسة المحفوظة
+        if (isAdmin) {
+            adminBtn.classList.add('active');
+            adminBtn.innerHTML = '<i class="bi bi-unlock-fill"></i>';
+            adminBtn.title = 'تسجيل خروج';
+            document.getElementById('participantsTab').style.display = '';
+            document.getElementById('adminBar').classList.add('show');
+        }
+
+        // تفعيل الأدمن
+        function activateAdmin() {
+            isAdmin = true;
+            localStorage.setItem('isAdmin', 'true');
+            adminBtn.classList.add('active');
+            adminBtn.innerHTML = '<i class="bi bi-unlock-fill"></i>';
+            adminBtn.title = 'تسجيل خروج';
+            document.getElementById('participantsTab').style.display = '';
+            document.getElementById('adminBar').classList.add('show');
+            showToast('تم تفعيل وضع الأدمن');
+        }
+
+        // إلغاء الأدمن
+        function deactivateAdmin() {
+            isAdmin = false;
+            localStorage.removeItem('isAdmin');
+            adminBtn.classList.remove('active');
+            adminBtn.innerHTML = '<i class="bi bi-person-lock"></i>';
+            adminBtn.title = 'الأدمن';
+            document.getElementById('participantsTab').style.display = 'none';
+            document.getElementById('adminBar').classList.remove('show');
+            if (document.querySelector('.activity-tab.active')?.dataset.panel === 'participants') {
+                document.querySelector('.activity-tab[data-panel="courses"]').click();
+            }
+            showToast('تم تسجيل خروج الأدمن');
+        }
+
+        // ضغط زر الأدمن
+        adminBtn.addEventListener('click', function() {
+            if (isAdmin) {
+                deactivateAdmin();
+            } else {
+                const pass = prompt('أدخل كلمة سر الأدمن:');
+                if (pass === ADMIN_PASSWORD) {
+                    activateAdmin();
+                } else if (pass !== null) {
+                    showToast('كلمة السر خاطئة');
+                }
+            }
+        });
+
+        // زر خروج من الشريط
+        document.getElementById('adminLogoutBtn').addEventListener('click', deactivateAdmin);
+
+        // === المشاركين ===
+        let participants = JSON.parse(localStorage.getItem('participants')) || [];
+        function escHtml(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+
+        function renderParticipants() {
+            const body = document.getElementById('participantsBody');
+            const empty = document.getElementById('noParticipants');
+            body.innerHTML = '';
+            if (!participants.length) { 
+                empty.textContent = 'لا يوجد متدربون مسجلون في هذه الدورة حالياً';
+                empty.style.display = 'block'; 
+                return; 
+            }
+            empty.style.display = 'none';
+            participants.forEach((p, i) => {
+                body.innerHTML += '<tr><td>'+(i+1)+'</td><td>'+escHtml(p.name)+'</td><td>'+escHtml(p.phone)+'</td><td>'+escHtml(p.event)+'</td><td><button class="btn-sm-action btn-edit" onclick="editP('+i+')"><i class="bi bi-pencil"></i> تعديل</button> <button class="btn-sm-action btn-delete" onclick="deleteP('+i+')"><i class="bi bi-trash"></i> حذف</button></td></tr>';
+            });
+        }
+
+        function saveP() { localStorage.setItem('participants', JSON.stringify(participants)); }
+        const modal = document.getElementById('participantModal');
+
+        document.getElementById('addParticipantBtn').addEventListener('click', () => {
+            document.getElementById('modalTitle').textContent = 'إضافة مشارك';
+            document.getElementById('editId').value = '';
+            document.getElementById('pName').value = '';
+            document.getElementById('pPhone').value = '';
+            document.getElementById('pEvent').value = '';
+            modal.classList.add('show');
+        });
+
+        document.getElementById('modalCancel').addEventListener('click', () => modal.classList.remove('show'));
+        modal.addEventListener('click', e => { if (e.target === modal) modal.classList.remove('show'); });
+
+        document.getElementById('modalSave').addEventListener('click', () => {
+            const n = document.getElementById('pName').value.trim();
+            const ph = document.getElementById('pPhone').value.trim();
+            const ev = document.getElementById('pEvent').value.trim();
+            const eid = document.getElementById('editId').value;
+            if (!n || !ph || !ev) { showToast('الرجاء ملء جميع الحقول'); return; }
+            if (eid !== '') { participants[parseInt(eid)] = {name:n,phone:ph,event:ev}; showToast('تم تحديث بيانات المتدرب'); }
+            else { participants.push({name:n,phone:ph,event:ev}); showToast('  تم تسجيل المتدرب بنجاح'); }
+            saveP(); renderParticipants(); modal.classList.remove('show');
+        });
+
+        window.editP = function(i) {
+            document.getElementById('modalTitle').textContent = 'تعديل متدرب';
+            document.getElementById('editId').value = i;
+            document.getElementById('pName').value = participants[i].name;
+            document.getElementById('pPhone').value = participants[i].phone;
+            document.getElementById('pEvent').value = participants[i].event;
+            modal.classList.add('show');
+        };
+
+        window.deleteP = function(i) { participants.splice(i, 1); saveP(); renderParticipants(); showToast(' تم إزالة المتدرب من السجل '); };
+        renderParticipants();
+
+        // === ألبوم الصور ===
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('click', function() {
+                document.getElementById('lightboxImg').src = this.dataset.img;
+                document.getElementById('lightboxImg').alt = this.dataset.caption;
+                document.getElementById('lightbox').classList.add('show');
+            });
+        });
+
+        document.getElementById('lightboxClose').addEventListener('click', () => document.getElementById('lightbox').classList.remove('show'));
+        document.getElementById('lightbox').addEventListener('click', e => { if (e.target.id === 'lightbox') document.getElementById('lightbox').classList.remove('show'); });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') { document.getElementById('lightbox').classList.remove('show'); modal.classList.remove('show'); } });
+
+        // === نموذج التواصل ===
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            if (['cName','cPhone','cEmail','cSubject','cMessage'].some(id => !document.getElementById(id).value.trim())) { showToast('الرجاء ملء جميع الحقول'); return; }
+            showToast('شكراً لتواصلك مع مسار التميز، سيتم الرد عليك قريباً'); this.reset();
+        });
+
+        // === تمرير سلس ===
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href && href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        window.scrollTo({
+                            top: target.getBoundingClientRect().top + window.pageYOffset - 82,
+                            behavior: 'smooth'
+                        });
+                        const navCollapse = document.getElementById('navbarNav');
+                        const bs = bootstrap.Collapse.getInstance(navCollapse);
+                        if (bs) bs.hide();
+                    }
+                }
+            });
+        });
+
+        // === رابط نشط ===
+        const secs = document.querySelectorAll('section, #hero');
+        const nLinks = document.querySelectorAll('.navbar-nav .nav-link');
+        window.addEventListener('scroll', () => {
+            let cur = '';
+            secs.forEach(s => { if (window.scrollY >= s.offsetTop - 100) cur = s.getAttribute('id'); });
+            nLinks.forEach(l => { l.classList.toggle('active', l.getAttribute('href') === '#' + cur); });
+        });
+
+        // === معالجة أخطاء الصور ===
+        document.querySelectorAll('img').forEach(img => {
+            img.onerror = function() { this.src = 'https://via.placeholder.com/300x200/f3f4f6/9ca3af?text=صورة+غير+متوفرة'; };
+        });
+    </script>
+</body>
+</html>

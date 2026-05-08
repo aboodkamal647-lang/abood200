@@ -1,0 +1,57 @@
+<?php
+use PHPMailer\PHPMailer\PHPMailer;
+use PHPMailer\PHPMailer\Exception;
+
+require 'vendor/autoload.php'; // لو مركب PHPMailer بالـ Composer
+// أو استخدم require_once لمسار ملفات PHPMailer يدوياً
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $name  = htmlspecialchars($_POST['name']);
+    $email = htmlspecialchars($_POST['email']);
+    $date  = htmlspecialchars($_POST['date']);
+
+    $mail = new PHPMailer(true);
+
+    try {
+        // إعدادات SMTP
+        $mail->isSMTP();
+        $mail->Host       = 'smtp.gmail.com';
+        $mail->SMTPAuth   = true;
+        $mail->Username   = 'YOUR_GMAIL@gmail.com'; // بريدك الجيميل
+        $mail->Password   = 'YOUR_APP_PASSWORD'; // كلمة مرور التطبيق (مش الباسورد العادي)
+        $mail->SMTPSecure = 'tls';
+        $mail->Port       = 587;
+
+        // بيانات الإرسال والاستقبال
+        $mail->setFrom('YOUR_GMAIL@gmail.com', 'حجوزات الموقع');
+        $mail->addAddress('kamalabood674@gmail.com', 'Abood Kamal');
+
+        // المحتوى
+        $mail->isHTML(false);
+        $mail->Subject = 'حجز جديد من الموقع';
+        $mail->Body    = "تم استلام حجز جديد:\n\n".
+                         "الاسم: $name\n".
+                         "البريد الإلكتروني: $email\n".
+                         "تاريخ الحجز: $date\n";
+
+        $mail->send();
+        echo 'تم إرسال الحجز بنجاح!';
+    } catch (Exception $e) {
+        echo "حدث خطأ أثناء إرسال الحجز: {$mail->ErrorInfo}";
+    }
+}
+?>
+
+<!-- نموذج الحجز -->
+<form method="post" action="">
+    <label>الاسم:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>البريد الإلكتروني:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>تاريخ الحجز:</label><br>
+    <input type="date" name="date" required><br><br>
+
+    <button type="submit">إرسال الحجز</button>
+</form>
